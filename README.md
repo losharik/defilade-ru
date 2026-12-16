@@ -4,7 +4,7 @@
 
 **[Скачать русификатор v1.0 (ZIP)](https://github.com/neoru-droid/defilade-ru/releases/latest)** · [Все версии](https://github.com/neoru-droid/defilade-ru/releases) · [Установка](#установка)
 
-Проверено на патче Early Access v0.1.241 (сборка Steam 27420905).
+Проверено на патче Early Access v0.1.240 (сборка Steam 27420905).
 
 ![Обложка русификатора Defilade](docs/screenshots/cover_wide.png)
 
