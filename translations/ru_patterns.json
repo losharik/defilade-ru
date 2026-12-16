@@ -1,0 +1,630 @@
+[
+  {
+    "pattern": "^(?i)loading\\.{0,3}$",
+    "replace": "Загрузка..."
+  },
+  {
+    "pattern": "^(?i)connecting\\.{0,3}$",
+    "replace": "Подключение..."
+  },
+  {
+    "pattern": "^(?i)saving\\.{0,3}$",
+    "replace": "Сохранение..."
+  },
+  {
+    "pattern": "^(?i)squad\\s+(\\d+)$",
+    "replace": "Отделение $1"
+  },
+  {
+    "pattern": "^(?i)team\\s+(\\d+)$",
+    "replace": "Группа $1"
+  },
+  {
+    "pattern": "^(?i)player\\s+(\\d+)$",
+    "replace": "Игрок $1"
+  },
+  {
+    "pattern": "^(?i)wave\\s+(\\d+)$",
+    "replace": "Волна $1"
+  },
+  {
+    "pattern": "^(?i)floor\\s+(\\d+)$",
+    "replace": "Этаж $1"
+  },
+  {
+    "pattern": "^(?i)reloading\\s*\\(([^)]+)\\)$",
+    "replace": "Перезарядка ($1)"
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s*/\\s*(\\d+)\\s+alive$",
+    "replace": "В строю: $1 / $2"
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s+men$",
+    "replace": "$1 чел."
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s+squads?$",
+    "replace": "$1 отд."
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s+vehicles?$",
+    "replace": "$1 техн."
+  },
+  {
+    "pattern": "^(?i)tickets\\s*[:：]\\s*(.+)$",
+    "replace": "Подкрепления: $1"
+  },
+  {
+    "pattern": "^(?i)supply\\s*[:：]\\s*(.+)$",
+    "replace": "Снабжение: $1"
+  },
+  {
+    "pattern": "^(?i)ammo\\s*[:：]\\s*(.+)$",
+    "replace": "Боеприпасы: $1"
+  },
+  {
+    "pattern": "^(?i)health\\s*[:：]\\s*(.+)$",
+    "replace": "Здоровье: $1"
+  },
+  {
+    "pattern": "^(?i)fps\\s*cap\\s*[:：]\\s*(.+)$",
+    "replace": "Лимит FPS: $1"
+  },
+  {
+    "pattern": "^(?i)camera\\s*speed\\s*[:：]\\s*(.+)$",
+    "replace": "Скорость камеры: $1"
+  },
+  {
+    "pattern": "^(?i)ai\\s*supply\\s*[:：]\\s*(.+)$",
+    "replace": "Снабжение ИИ: $1"
+  },
+  {
+    "pattern": "^(?i)map\\s*size\\s*[:：]\\s*(.+)$",
+    "replace": "Размер карты: $1"
+  },
+  {
+    "pattern": "^(?i)fog\\s*of\\s*war\\s*[:：]\\s*(.+)$",
+    "replace": "Туман войны: $1"
+  },
+  {
+    "pattern": "^(?i)graphics\\s*[:：]\\s*(.+)$",
+    "replace": "Графика: $1"
+  },
+  {
+    "pattern": "^(?i)anti-aliasing\\s*[:：]\\s*(.+)$",
+    "replace": "Сглаживание: $1"
+  },
+  {
+    "pattern": "^(?i)vsync\\s*[:：]\\s*(.+)$",
+    "replace": "Вертикальная синхронизация: $1"
+  },
+  {
+    "pattern": "^(?i)fullscreen\\s*[:：]\\s*(.+)$",
+    "replace": "Полный экран: $1"
+  },
+  {
+    "pattern": "^(?i)voice\\s*(?:volume|level)\\s*[:：]\\s*(.+)$",
+    "replace": "Громкость голоса: $1"
+  },
+  {
+    "pattern": "^(?i)master\\s*volume\\s*[:：]\\s*(.+)$",
+    "replace": "Общая громкость: $1"
+  },
+  {
+    "pattern": "^(?i)music\\s*volume\\s*[:：]\\s*(.+)$",
+    "replace": "Громкость музыки: $1"
+  },
+  {
+    "pattern": "^(?i)sfx\\s*volume\\s*[:：]\\s*(.+)$",
+    "replace": "Громкость эффектов: $1"
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s+MIN$",
+    "replace": "$1 МИН"
+  },
+  {
+    "pattern": "^(?i)A MINUTE,\\s*(\\d+)\\s+LORR(?:Y|IES)$",
+    "replace": "В МИНУТУ, ГРУЗОВИКОВ: $1"
+  },
+  {
+    "pattern": "^(?i)HOLD ITS SQUARE\\s+(\\d+)s\\s+TO TAKE IT$",
+    "replace": "УДЕРЖИВАЙТЕ ПЛОЩАДЬ $1 с ДЛЯ ЗАХВАТА"
+  },
+  {
+    "pattern": "^DEMO\\s*·\\s*(.+)$",
+    "replace": "ДЕМО · $1"
+  },
+  {
+    "pattern": "^(?i)renderer\\s+(.+)$",
+    "replace": "Рендерер: $1"
+  },
+  {
+    "pattern": "^(?i)the men think, see and shoot the same at every preset\\.\\s*Renderer:\\s*(.+)$",
+    "replace": "Бойцы мыслят, видят и стреляют одинаково при любом качестве. Рендерер: $1"
+  },
+  {
+    "pattern": "^(?i)stops the match for every player\\s*·\\s*(\\d+)\\s+left$",
+    "replace": "Ставит матч на паузу для всех игроков · осталось: $1"
+  },
+  {
+    "pattern": "^(?i)FORTIFY\\s+(\\d+)$",
+    "replace": "УКРЕПИТЬ  $1"
+  },
+  {
+    "pattern": "^(?i)COMING\\s+(\\d+)\\s*S$",
+    "replace": "В ПУТИ: $1 с"
+  },
+  {
+    "pattern": "^(?i)TAKING\\s+(\\d+)\\s*s$",
+    "replace": "ЗАХВАТ: $1 с"
+  },
+  {
+    "pattern": "^(?i)TRAINING\\s+(\\d+)\\s*S$",
+    "replace": "ОБУЧЕНИЕ: $1 с"
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s+OF\\s+(\\d+)\\s+\\+(\\d+)\\s+TRAINING$",
+    "replace": "$1 ИЗ $2  +$3 В ОБУЧЕНИИ"
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s+OF\\s+(\\d+)$",
+    "replace": "$1 ИЗ $2"
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s*·\\s*(\\d+)\\s+(?:MAN|MEN)$",
+    "replace": "$1 · $2 ЧЕЛ."
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s+MAN$",
+    "replace": "$1 ЧЕЛ."
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s*M\\s+DUG$",
+    "replace": "ВЫРЫТО $1 М"
+  },
+  {
+    "pattern": "^(?i)DRONE PILOT\\s+(\\d+\\s*/\\s*\\d+)$",
+    "replace": "ПИЛОТ БПЛА  $1"
+  },
+  {
+    "pattern": "^(?i)GUNNER\\s+(\\d+\\s*/\\s*\\d+)$",
+    "replace": "ПУЛЕМЁТЧИК  $1"
+  },
+  {
+    "pattern": "^(?i)MORTAR CREW\\s+(\\d+\\s*/\\s*\\d+)$",
+    "replace": "МИНОМЁТЧИКИ  $1"
+  },
+  {
+    "pattern": "^(?i)OBSERVER\\s+(\\d+\\s*/\\s*\\d+)$",
+    "replace": "НАБЛЮДАТЕЛЬ  $1"
+  },
+  {
+    "pattern": "^(?i)RUNNER\\s+(\\d+\\s*/\\s*\\d+)$",
+    "replace": "ПОДНОСЧИК  $1"
+  },
+  {
+    "pattern": "^(?i)MEDEVACS\\s+(\\d+\\s*/\\s*\\d+)$",
+    "replace": "МЕДЭВАК  $1"
+  },
+  {
+    "pattern": "^(?i)Everybody off\\.\\s*(\\d+)\\s+aboard\\.$",
+    "replace": "Всем спешиться. На борту: $1."
+  },
+  {
+    "pattern": "^(?i)(x[\\d.]+)\\s+A DELIVERY$",
+    "replace": "$1 ЗА ХОДКУ"
+  },
+  {
+    "pattern": "^(?i)ROAD\\s+(\\d+)\\s*M$",
+    "replace": "ДОРОГА $1 М"
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s+BASES?\\s+SUPPLIED$",
+    "replace": "БАЗ НА СНАБЖЕНИИ: $1"
+  },
+  {
+    "pattern": "^(?i)([+-]?\\d+)\\s*/\\s*MIN$",
+    "replace": "$1 / МИН"
+  },
+  {
+    "pattern": "^(?i)NEEDS\\s+(.+)$",
+    "replace": "НУЖНО: $1"
+  },
+  {
+    "pattern": "^(?i)FORWARD BASE\\s+BUILDING\\s+(\\d+%)$",
+    "replace": "ПЕРЕДОВАЯ БАЗА: СТРОЙКА $1"
+  },
+  {
+    "pattern": "^(?i)FORWARD BASE\\s+(\\d+%),\\s*NO\\s+MEN$",
+    "replace": "ПЕРЕДОВАЯ БАЗА: $1, НЕТ БОЙЦОВ"
+  },
+  {
+    "pattern": "^(?i)OUTPOST\\s+BUILDING\\s+(\\d+%)$",
+    "replace": "ОПОРНЫЙ ПУНКТ: СТРОЙКА $1"
+  },
+  {
+    "pattern": "^(?i)OUTPOST\\s+(\\d+%),\\s*NO\\s+MEN$",
+    "replace": "ОПОРНЫЙ ПУНКТ: $1, НЕТ БОЙЦОВ"
+  },
+  {
+    "pattern": "^(?i)BARRACKS\\s+BUILDING\\s+(\\d+%)$",
+    "replace": "КАЗАРМА: СТРОЙКА $1"
+  },
+  {
+    "pattern": "^(?i)BARRACKS\\s+(\\d+%),\\s*NO\\s+MEN$",
+    "replace": "КАЗАРМА: $1, НЕТ БОЙЦОВ"
+  },
+  {
+    "pattern": "^(?i)FACTORY\\s+BUILDING\\s+(\\d+%)$",
+    "replace": "ТЕХПАРК: СТРОЙКА $1"
+  },
+  {
+    "pattern": "^(?i)FACTORY\\s+(\\d+%),\\s*NO\\s+MEN$",
+    "replace": "ТЕХПАРК: $1, НЕТ БОЙЦОВ"
+  },
+  {
+    "pattern": "^(?i)RESEARCH\\s+BUILDING\\s+(\\d+%)$",
+    "replace": "РАЗРАБОТКИ: СТРОЙКА $1"
+  },
+  {
+    "pattern": "^(?i)RESEARCH\\s+(\\d+%),\\s*NO\\s+MEN$",
+    "replace": "РАЗРАБОТКИ: $1, НЕТ БОЙЦОВ"
+  },
+  {
+    "pattern": "^(?i)HELIPAD\\s+BUILDING\\s+(\\d+%)$",
+    "replace": "ВЕРТОДРОМ: СТРОЙКА $1"
+  },
+  {
+    "pattern": "^(?i)HELIPAD\\s+(\\d+%),\\s*NO\\s+MEN$",
+    "replace": "ВЕРТОДРОМ: $1, НЕТ БОЙЦОВ"
+  },
+  {
+    "pattern": "^(?i)MEDIC TENT\\s+BUILDING\\s+(\\d+%)$",
+    "replace": "МЕДПУНКТ: СТРОЙКА $1"
+  },
+  {
+    "pattern": "^(?i)MEDIC TENT\\s+(\\d+%),\\s*NO\\s+MEN$",
+    "replace": "МЕДПУНКТ: $1, НЕТ БОЙЦОВ"
+  },
+  {
+    "pattern": "^(?i)CONCRETE BUNKER\\s+BUILDING\\s+(\\d+%)$",
+    "replace": "БЕТОННЫЙ БУНКЕР: СТРОЙКА $1"
+  },
+  {
+    "pattern": "^(?i)CONCRETE BUNKER\\s+(\\d+%),\\s*NO\\s+MEN$",
+    "replace": "БЕТОННЫЙ БУНКЕР: $1, НЕТ БОЙЦОВ"
+  },
+  {
+    "pattern": "^(?i)BUNKER\\s+BUILDING\\s+(\\d+%)$",
+    "replace": "БУНКЕР: СТРОЙКА $1"
+  },
+  {
+    "pattern": "^(?i)BUNKER\\s+(\\d+%),\\s*NO\\s+MEN$",
+    "replace": "БУНКЕР: $1, НЕТ БОЙЦОВ"
+  },
+  {
+    "pattern": "^(?i)([+-]?\\d+)\\s+A MINUTE\\s*·\\s*(x[\\d.]+)\\s+A DELIVERY$",
+    "replace": "$1 В МИНУТУ · $2 ЗА ХОДКУ"
+  },
+  {
+    "pattern": "^(?i)(\\d+\\s*/\\s*\\d+)\\s+\\+(\\d+)\\s+COMING$",
+    "replace": "$1  +$2 В ПУТИ"
+  },
+  {
+    "pattern": "^(?i)(\\d+\\s*/\\s*\\d+)\\s+COMING$",
+    "replace": "$1  В ПУТИ"
+  },
+  {
+    "pattern": "^(?i)ENEMY TAKING\\s+(\\d+)\\s*s$",
+    "replace": "ВРАГ ЗАХВАТЫВАЕТ: $1 с"
+  },
+  {
+    "pattern": "^(?i)NO MEN\\s+(\\d+:\\d+)$",
+    "replace": "НЕТ БОЙЦОВ  $1"
+  },
+  {
+    "pattern": "^(?i)UNDEFENDED,\\s*LOST IN\\s+(\\d+)\\s*S$",
+    "replace": "БЕЗ ЗАЩИТЫ, ПОТЕРЯ ЧЕРЕЗ $1 с"
+  },
+  {
+    "pattern": "^(?i)AMMO TRUCK\\s+TRAINING\\s+(\\d+)\\s*s$",
+    "replace": "ГРУЗОВИК БК: СБОРКА $1 с"
+  },
+  {
+    "pattern": "^(?i)SUPPLY LORRY\\s+TRAINING\\s+(\\d+)\\s*s$",
+    "replace": "ГРУЗОВИК СНАБЖЕНИЯ: СБОРКА $1 с"
+  },
+  {
+    "pattern": "^(?i)DIGGER\\s+TRAINING\\s+(\\d+)\\s*s$",
+    "replace": "ЭКСКАВАТОР: СБОРКА $1 с"
+  },
+  {
+    "pattern": "^(?i)MEDEVAC\\s+TRAINING\\s+(\\d+)\\s*s$",
+    "replace": "МЕДЭВАК: ОБУЧЕНИЕ $1 с"
+  },
+  {
+    "pattern": "^(?i)AMBULANCE\\s+TRAINING\\s+(\\d+)\\s*s$",
+    "replace": "САНИТАРНАЯ МАШИНА: СБОРКА $1 с"
+  },
+  {
+    "pattern": "^(?i)(.+?)\\s+TRAINING\\s+(\\d+)\\s*s$",
+    "replace": "$1: ПОДГОТОВКА $2 с"
+  },
+  {
+    "pattern": "^Who holds the town, and what holding it is worth:\\s*(\\d+%)\\s+more on every load your lorries bring\\.\\s*A clock shows while it is changing hands\\.$",
+    "replace": "Кто контролирует город и что даёт удержание: на $1 больше снабжения с каждой ходки грузовиков. Во время захвата показан таймер."
+  },
+  {
+    "pattern": "^(?i)EVERY MEDIC TENT HAS ITS\\s+(\\d+)$",
+    "replace": "В КАЖДОМ МЕДПУНКТЕ ПО $1 ЧЕЛ."
+  },
+  {
+    "pattern": "^A, B and C on the map\\. Stand men on one with none of the enemy there to take it\\. Each one you hold adds (\\d+) men a minute\\.$",
+    "replace": "Точки A, B и C на карте. Разместите бойцов на точке без противника рядом, чтобы захватить её. Каждая удерживаемая точка добавляет $1 чел. в минуту."
+  },
+  {
+    "pattern": "^Your money for bases, buildings, men and vehicles\\. Lorries bring it in, and every town you hold adds (\\d+%) to each load\\.$",
+    "replace": "Ресурс для баз, построек, бойцов и техники. Грузовики подвозят снабжение, а каждый удерживаемый город добавляет $1 к каждому грузу."
+  },
+  {
+    "pattern": "^Slides (.+?) off the screen for a clear view of the battle, and brings it back\\.$",
+    "replace": "Убирает блок «$1» за край экрана для чистого обзора боя и возвращает обратно."
+  },
+  {
+    "pattern": "^What a plain right-click on the ground does for this squad\\. MOVE gets there\\. ATTACK MOVE fights its way there and takes it\\. SECURE AREA clears the ground round the click and holds it\\.(?:.*?) DIRECT puts every man under your direct control\\.$",
+    "replace": "Действие по обычному правому клику по земле для этого отделения. ДВИЖЕНИЕ: выйти в точку. АТАКА В ДВИЖЕНИИ: пробиться с боем и занять её. ЗАНЯТЬ СЕКТОР: зачистить и удерживать район вокруг клика. РУЧНОЙ: прямой контроль над каждым бойцом."
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s+RUNNERS?\\s+AT\\s+MOST$",
+    "replace": "МАКС. ПОДНОСЧИКОВ: $1"
+  },
+  {
+    "pattern": "^(\\d+)\\s*M\\s+(\\d+%)$",
+    "replace": "$1 М  $2"
+  },
+  {
+    "pattern": "^(?i)FPV\\s+(.+)$",
+    "replace": "FPV  $1"
+  },
+  {
+    "pattern": "^(?i)match time\\s+(\\d+:\\d+)$",
+    "replace": "Время боя: $1"
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s+MEN\\s*·\\s*(.+)$",
+    "replace": "$1 ЧЕЛ. · $2"
+  },
+  {
+    "pattern": "^(?i)SECTION\\s+(\\d+)\\s*\\|\\s*(\\d+)\\s+MEN$",
+    "replace": "ГРУППА $1 | $2 ЧЕЛ."
+  },
+  {
+    "pattern": "^(?i)SECTION\\s+(\\d+)\\s*\\|\\s*1\\s+MAN$",
+    "replace": "ГРУППА $1 | 1 ЧЕЛ."
+  },
+  {
+    "pattern": "^(?i)SECTION\\s+(\\d+)$",
+    "replace": "ГРУППА $1"
+  },
+  {
+    "pattern": "^(?i)SQUAD\\s+(\\d+)\\s*\\|\\s*(\\d+)\\s+MEN$",
+    "replace": "ОТДЕЛЕНИЕ $1 | $2 ЧЕЛ."
+  },
+  {
+    "pattern": "^(?i)SQUAD\\s+(\\d+)\\s*\\|\\s*1\\s+MAN$",
+    "replace": "ОТДЕЛЕНИЕ $1 | 1 ЧЕЛ."
+  },
+  {
+    "pattern": "^(?i)IN THE HULLS\\s*\\|\\s*(\\d+)$",
+    "replace": "В ТЕХНИКЕ | $1"
+  },
+  {
+    "pattern": "^(?i)FALLEN\\s*\\|\\s*(\\d+)$",
+    "replace": "ПОГИБШИЕ | $1"
+  },
+  {
+    "pattern": "^(?i)HOME\\s*\\|\\s*(\\d+)$",
+    "replace": "НА БАЗУ | $1"
+  },
+  {
+    "pattern": "^(?i)MEN\\s+(\\d+)$",
+    "replace": "БОЙЦЫ $1"
+  },
+  {
+    "pattern": "^(?i)SMOKE\\s+(\\d+)$",
+    "replace": "ДЫМ $1"
+  },
+  {
+    "pattern": "^(?i)GRENADE\\s+(\\d+)$",
+    "replace": "ГРАНАТЫ $1"
+  },
+  {
+    "pattern": "^(?i)ROCKET\\s+(\\d+)$",
+    "replace": "РАКЕТЫ $1"
+  },
+  {
+    "pattern": "^(?i)AMMO\\s+(\\d+%)$",
+    "replace": "БК $1"
+  },
+  {
+    "pattern": "^(?i)AMMO\\s+(\\d+)$",
+    "replace": "БК $1"
+  },
+  {
+    "pattern": "^(?i)LORRY\\s+(\\d+)\\s*S$",
+    "replace": "ГРУЗОВИК $1 с"
+  },
+  {
+    "pattern": "^(?i)BEING TAKEN\\s*·?\\s*(\\d+)\\s*S$",
+    "replace": "ПОТЕРЯ · $1 с"
+  },
+  {
+    "pattern": "^(?i)TAKING\\s*·?\\s*(\\d+)\\s*S$",
+    "replace": "ЗАХВАТ · $1 с"
+  },
+  {
+    "pattern": "^(?i)BUILDING\\s+(\\d+%)$",
+    "replace": "СТРОЙКА $1"
+  },
+  {
+    "pattern": "^(?i)DEFENDED\\s+(\\d+)\\s*S$",
+    "replace": "УДЕРЖАНО $1 с"
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s+MEN$",
+    "replace": "$1 ЧЕЛ."
+  },
+  {
+    "pattern": "^(?i)1\\s+MAN$",
+    "replace": "1 ЧЕЛ."
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s*/\\s*(\\d+)\\s+XP$",
+    "replace": "$1 / $2 ОПЫТА"
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s+XP$",
+    "replace": "$1 ОПЫТА"
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s+ROUNDS?$",
+    "replace": "$1 выстр."
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s+GUNS?\\s*·\\s*(\\d+)\\s+ROUNDS?$",
+    "replace": "ОРУДИЙ: $1 · СНАРЯДОВ: $2"
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s*/\\s*(\\d+)\\s*·\\s*DEPLOYED\\s*·\\s*LOAD\\s+(\\d+s)$",
+    "replace": "$1/$2 · РАЗВЁРНУТ · ЗАРЯДКА $3"
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s*/\\s*(\\d+)\\s*·\\s*DEPLOYED$",
+    "replace": "$1/$2 · РАЗВЁРНУТ"
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s*/\\s*(\\d+)\\s*·\\s*PACKING$",
+    "replace": "$1/$2 · СВЁРТЫВАНИЕ"
+  },
+  {
+    "pattern": "^(?i)DRAG TO SIZE\\s*·\\s*(\\d+\\s*M)$",
+    "replace": "ПОТЯНИТЕ ДЛЯ РАЗМЕРА · $1"
+  },
+  {
+    "pattern": "^(?i)Put down a gunner at\\s+(\\d+\\s*m)$",
+    "replace": "Снял пулемётчика на $1"
+  },
+  {
+    "pattern": "^(?i)Revived\\s+(.+)$",
+    "replace": "Поднял: $1"
+  },
+  {
+    "pattern": "^(?i)BARRACKS\\s*·\\s*NEAR\\s+(.+)$",
+    "replace": "КАЗАРМА · РЯДОМ С $1"
+  },
+  {
+    "pattern": "^(?i)FORWARD BASE\\s*·\\s*NEAR\\s+(.+)$",
+    "replace": "ПЕРЕДОВАЯ БАЗА · РЯДОМ С $1"
+  },
+  {
+    "pattern": "^(?i)MEDIC TENT\\s*·\\s*NEAR\\s+(.+)$",
+    "replace": "МЕДПУНКТ · РЯДОМ С $1"
+  },
+  {
+    "pattern": "^(?i)NEAR\\s+([A-Z0-9]+)$",
+    "replace": "РЯДОМ С $1"
+  },
+  {
+    "pattern": "^(?i)POINT\\s+([A-Z0-9]+)$",
+    "replace": "ТОЧКА $1"
+  },
+  {
+    "pattern": "^(?i)A MAN AT\\s+(\\d+\\s*M)$",
+    "replace": "ПЕХОТИНЕЦ НА $1"
+  },
+  {
+    "pattern": "^(?i)Settled after\\s+([^,]+),\\s+(.+)\\s+lying$",
+    "replace": "Стабилизация через $1, лёжа $2"
+  },
+  {
+    "pattern": "^(?i)Wider walking\\s+([^,]+),\\s+pinned\\s+([^,]+),\\s+hit\\s+(.+)$",
+    "replace": "Разброс шире: на ходу $1, под огнём $2, при ранении $3"
+  },
+  {
+    "pattern": "^(?i)Crouched\\s+(\\d+%)\\s+at\\s+(\\d+),\\s+(\\d+%)\\s+at\\s+(\\d+),\\s+(\\d+%)\\s+at\\s+(\\d+\\s*m)$",
+    "replace": "С колена: $1 на $2 м, $3 на $4 м, $5 на $6"
+  },
+  {
+    "pattern": "^(?i)Down again:\\s+([^,]+),\\s+then\\s+([^;]+);\\s+up at\\s+([^,]+),\\s+then\\s+(.+)$",
+    "replace": "Повторное падение: $1, затем $2; подъём с $3, затем $4"
+  },
+  {
+    "pattern": "^(?i)A rifle round into him down takes\\s+(.+)\\s+off$",
+    "replace": "Выстрел из винтовки по сбитому отнимает $1"
+  },
+  {
+    "pattern": "^(?i)A medic has him up in\\s+([^,]+),\\s+anyone else\\s+(.+)$",
+    "replace": "Медик поднимает за $1, остальные за $2"
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s+inside\\s+([^,]+),\\s+nothing past\\s+([^,]+),\\s+thrown\\s+(.+)$",
+    "replace": "$1 урона в радиусе $2, свыше $3 без урона, бросок на $4"
+  },
+  {
+    "pattern": "^(?i)([A-Z0-9]+)\\s+in\\s+(\\d+)\\s+XP:\\s+hits\\s+([^,]+),\\s+reload\\s+(.+)$",
+    "replace": "$1 через $2 опыта: меткость $3, перезарядка $4"
+  },
+  {
+    "pattern": "^(?i)([A-Z0-9]+)\\s+in\\s+(\\d+)\\s+XP:\\s+(.+)$",
+    "replace": "$1 через $2 опыта: $3"
+  },
+  {
+    "pattern": "^(?i)keeps heads down this near;\\s+(.+)\\s+on the bipod$",
+    "replace": "подавляет на этой дистанции; с сошек $1"
+  },
+  {
+    "pattern": "^(?i)his cone on a wall's lip;\\s+lying in the dirt\\s+(.+)\\s+more$",
+    "replace": "разброс у кромки стены; лёжа на грунте ещё $1"
+  },
+  {
+    "pattern": "^(?i)PATCH\\s+NOTES\\s+(.+)$",
+    "replace": "ИЗМЕНЕНИЯ $1"
+  },
+  {
+    "pattern": "^(?i)getting the graphics ready(\\.{0,3})$",
+    "replace": "подготовка графики$1"
+  },
+  {
+    "pattern": "^(?i)COMMAND\\s+(\\d+\\s*/\\s*\\d+)$",
+    "replace": "КОМАНД. $1"
+  },
+  {
+    "pattern": "^(?i)COMMAND\\s+(.+)$",
+    "replace": "КОМАНД. $1"
+  },
+  {
+    "pattern": "^(?i)SUPPLY\\s+(\\d+(?:\\s*/\\s*\\d+)?.*)$",
+    "replace": "СНАБЖЕНИЕ $1"
+  },
+  {
+    "pattern": "^(?i)TICKETS\\s+(.+)$",
+    "replace": "ПОДКРЕПЛЕНИЯ $1"
+  },
+  {
+    "pattern": "^(?i)ENEMY\\s+(.+)$",
+    "replace": "ПРОТИВНИК $1"
+  },
+  {
+    "pattern": "^(?i)MEN\\s+(\\d+\\s*/\\s*\\d+)$",
+    "replace": "БОЙЦЫ $1"
+  },
+  {
+    "pattern": "^(?i)PAUSE\\s+\\[?(?:SPACE)\\]?$",
+    "replace": "ПАУЗА [ПРОБЕЛ]"
+  },
+  {
+    "pattern": "^EARLY ACCESS\\s*·\\s*(v?[0-9.]+)\\s+build\\s+(.+?)\\s*·\\s*(©.*)$",
+    "replace": "РАННИЙ ДОСТУП · $1  сборка $2 · $3"
+  }
+]
