@@ -7205,5 +7205,8 @@
   "x1,5 A BUDDY": "x1,5 ЗА ИГР.",
   "x1.5 A BUDDY": "x1,5 ЗА ИГР.",
   "x2 A BUDDY": "x2 ЗА ИГР.",
-  "x3 A BUDDY": "x3 ЗА ИГР."
+  "x3 A BUDDY": "x3 ЗА ИГР.",
+  "Looking for that host on Steam ...": "Поиск этого хоста в Steam...",
+  "No open games from a host by that name. Type the start of their Steam name.": "Нет открытых игр от хоста с таким именем. Введите начало его имени в Steam.",
+  "find a host by name": "найти хоста по имени"
 }

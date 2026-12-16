@@ -1,12 +1,18 @@
-# Defilade - Русификатор v1.0
+# Defilade - Русификатор v1.0.1
 
 Перевёл на русский весь интерфейс Defilade: главное меню, настройки с пунктом «РУССКИЙ» в списке языков, режимы игры, боевой HUD, досье юнитов, радиосообщения и тактические подсказки.
 
-**[Скачать русификатор v1.0 (ZIP)](https://github.com/neoru-droid/defilade-ru/releases/latest)** · [Все версии](https://github.com/neoru-droid/defilade-ru/releases) · [Установка](#установка)
+**[Скачать русификатор v1.0.1 (ZIP)](https://github.com/neoru-droid/defilade-ru/releases/latest)** · [Все версии](https://github.com/neoru-droid/defilade-ru/releases) · [Установка](#установка)
 
-Проверено на патче Early Access v0.1.240 (сборка Steam 27420905).
+Проверено на патче Early Access v0.1.241 (сборка Steam 27426062).
 
 ![Обложка русификатора Defilade](docs/screenshots/cover_wide.png)
+
+## Что нового в v1.0.1
+
+- Убрал периодический обход 3D-сцены боя из скрипта перевода: исчезли регулярные рывки и подёргивания экрана в бою.
+- Улучшил совместимость установщика с DefiladeSE: корректно распознаёт `mods/DefiladeSE` и ставит мост без вмешательства в `libsentry` и `override.cfg`.
+- Доперевёл новые строки поиска хоста в Steam из патча v0.1.241.
 
 ## Что переведено
 
@@ -18,15 +24,15 @@
 
 ## Установка
 
-1. Скачай архив Defilade-RU-v1.0.zip и распакуй его целиком в отдельную папку.
+1. Скачай архив Defilade-RU-v1.0.1.zip и распакуй его целиком в отдельную папку.
 2. На Windows запусти Defilade-RU-Install.bat, проверь путь к папке с игрой и нажми «Установить русификатор». На Steam Deck / Linux выполни bash install-steamdeck.sh.
 3. Запусти игру - русский включится автоматически, а при желании язык можно переключать в настройках (ENGLISH / 简体中文 / РУССКИЙ).
 
 ## Проверка архива
 
-- Архив: `Defilade-RU-v1.0.zip`
-- SHA-256: `f9444807025a73a2b5445c2c7a6066a2965ecda76d667f0c44c0ad3ab880ae3d`
-- VirusTotal: [отчёт проверки](https://www.virustotal.com/gui/file/f9444807025a73a2b5445c2c7a6066a2965ecda76d667f0c44c0ad3ab880ae3d)
+- Архив: `Defilade-RU-v1.0.1.zip`
+- SHA-256: `1fd418e9fc2a88debabc9d861c5b095963b94c41561205d10c7d5bcea3353c70`
+- VirusTotal: [отчёт проверки](https://www.virustotal.com/gui/file/1fd418e9fc2a88debabc9d861c5b095963b94c41561205d10c7d5bcea3353c70)
 
 ## Скриншоты
 
