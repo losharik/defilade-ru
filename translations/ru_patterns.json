@@ -624,7 +624,123 @@
     "replace": "ПАУЗА [ПРОБЕЛ]"
   },
   {
+    "pattern": "^EARLY ACCESS\\s*·\\s*(v?[0-9.]+)\\s+build\\s+(\\d{1,2})\\s+([A-Za-z]{3})\\s+([0-9:]+)\\s*·\\s*(©.*)$",
+    "replace": "РАННИЙ ДОСТУП · $1  сборка $2 $3 $4 · $5"
+  },
+  {
     "pattern": "^EARLY ACCESS\\s*·\\s*(v?[0-9.]+)\\s+build\\s+(.+?)\\s*·\\s*(©.*)$",
     "replace": "РАННИЙ ДОСТУП · $1  сборка $2 · $3"
+  },
+  {
+    "pattern": "^(?i)twice your resolution,\\s*(\\d+)\\s*x\\s*(\\d+):\\s*needs a strong GPU$",
+    "replace": "вдвое выше вашего разрешения, $1 x $2: нужна мощная видеокарта"
+  },
+  {
+    "pattern": "^MAP\\s+·\\s+(.+)$",
+    "replace": "КАРТА   ·   $1"
+  },
+  {
+    "pattern": "^FOG OF WAR\\s+·\\s+(.+)$",
+    "replace": "ТУМАН ВОЙНЫ   ·   $1"
+  },
+  {
+    "pattern": "^TEAMS\\s+·\\s+(.+)$",
+    "replace": "КОМАНДЫ   ·   $1"
+  },
+  {
+    "pattern": "^YOUR SEAT\\s+·\\s+(.+?)\\s+another seat\\s+›$",
+    "replace": "ВАШЕ МЕСТО   ·   $1      другое место  ›"
+  },
+  {
+    "pattern": "^YOUR SEAT\\s+·\\s+(.+)$",
+    "replace": "ВАШЕ МЕСТО   ·   $1"
+  },
+  {
+    "pattern": "^YOUR ARMY\\s+·\\s+(\\d+)\\s+of\\s+(\\d+)\\s+men\\s+·\\s+(.+?)\\s+of\\s+(.+?)\\s+supply\\s+·\\s+over,\\s+cut to fit$",
+    "replace": "ВАША АРМИЯ   ·   $1 из $2 бойцов   ·   $3 из $4 снабжения   ·   сверх лимита, урезано"
+  },
+  {
+    "pattern": "^YOUR ARMY\\s+·\\s+(\\d+)\\s+of\\s+(\\d+)\\s+men\\s+·\\s+(.+?)\\s+of\\s+(.+?)\\s+supply$",
+    "replace": "ВАША АРМИЯ   ·   $1 из $2 бойцов   ·   $3 из $4 снабжения"
+  },
+  {
+    "pattern": "^(?i)(BLUE|RED|YELLOW|GREEN|CYAN|PURPLE|WHITE|ORANGE|MAGENTA|GREY)\\s+(you|AI|empty)\\s+(\\d+)\\s+men$",
+    "replace": "$1      $2      $3 чел."
+  },
+  {
+    "pattern": "^(?i)(BLUE|RED|YELLOW|GREEN|CYAN|PURPLE|WHITE|ORANGE|MAGENTA|GREY)\\s+(you|AI|empty)\\s+(\\d+)$",
+    "replace": "$1  $2  $3"
+  },
+  {
+    "pattern": "^(?i)(BLUE|RED|YELLOW|GREEN|CYAN|PURPLE|WHITE|ORANGE|MAGENTA|GREY)\\s+(you|AI|empty)$",
+    "replace": "$1      $2"
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s+KA-52s?$",
+    "replace": "$1 КА-52"
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s+T-90Ms?$",
+    "replace": "$1 Т-90М"
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s+T-90s?$",
+    "replace": "$1 Т-90"
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s+M1A2s?$",
+    "replace": "$1 M1A2"
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s+air\\s+defences?$",
+    "replace": "ПВО: $1"
+  },
+  {
+    "pattern": "^(?i)They are laying a bridge\\s+(.+)\\.$",
+    "replace": "Наводят мост $1."
+  },
+  {
+    "pattern": "^(?i)behind us,\\s+(.+)$",
+    "replace": "у нас в тылу, $1"
+  },
+  {
+    "pattern": "^(?i)GIVE ALL BACK\\s*\\((\\d+)\\)$",
+    "replace": "ВЕРНУТЬ ВСЁ ($1)"
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s+HURT$",
+    "replace": "РАНЕНО: $1"
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s+DAMAGED$",
+    "replace": "ПОВРЕЖДЕНО: $1"
+  },
+  {
+    "pattern": "^(?i)(.+?)\\s+before you can deploy$",
+    "replace": "$1 до высадки"
+  },
+  {
+    "pattern": "^(?i)building the battlefield\\s*\\.{0,3}$",
+    "replace": "создание поля боя..."
+  },
+  {
+    "pattern": "^(?i)building the city\\s*\\.{0,3}$",
+    "replace": "создание города..."
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s+MEN\\s+(\\d+)\\s+VEH$",
+    "replace": "$1 ЧЕЛ.  $2 ТЕХН."
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s+MEN\\s+(\\d+)\\s+VEHICLES\\s+·\\s+(.+)$",
+    "replace": "$1 ЧЕЛ.   $2 ТЕХН.   ·   $3"
+  },
+  {
+    "pattern": "^(?i)(\\d+)\\s+MEN\\s+(\\d+)\\s+VEHICLES$",
+    "replace": "$1 ЧЕЛ.   $2 ТЕХН."
+  },
+  {
+    "pattern": "^(\\d+(?:\\.\\d+)?)\\s+MS$",
+    "replace": "$1 МС"
   }
 ]
