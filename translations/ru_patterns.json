@@ -742,5 +742,129 @@
   {
     "pattern": "^(\\d+(?:\\.\\d+)?)\\s+MS$",
     "replace": "$1 МС"
+  },
+  {
+    "pattern": "^AUTO\\s+(\\d+)\\s*x\\s*(\\d+)$",
+    "replace": "АВТО  $1 x $2"
+  },
+  {
+    "pattern": "^FULL\\s+(\\d+)\\s*x\\s*(\\d+)$",
+    "replace": "ПОЛН.  $1 x $2"
+  },
+  {
+    "pattern": "^Restarts the game in (.+)\\.$",
+    "replace": "Перезапускает игру в режиме $1."
+  },
+  {
+    "pattern": "^(\\d{1,2})\\s+JAN$",
+    "replace": "$1 ЯНВ"
+  },
+  {
+    "pattern": "^(\\d{1,2})\\s+FEB$",
+    "replace": "$1 ФЕВ"
+  },
+  {
+    "pattern": "^(\\d{1,2})\\s+MAR$",
+    "replace": "$1 МАР"
+  },
+  {
+    "pattern": "^(\\d{1,2})\\s+APR$",
+    "replace": "$1 АПР"
+  },
+  {
+    "pattern": "^(\\d{1,2})\\s+MAY$",
+    "replace": "$1 МАЙ"
+  },
+  {
+    "pattern": "^(\\d{1,2})\\s+JUN$",
+    "replace": "$1 ИЮН"
+  },
+  {
+    "pattern": "^(\\d{1,2})\\s+JUL$",
+    "replace": "$1 ИЮЛ"
+  },
+  {
+    "pattern": "^(\\d{1,2})\\s+AUG$",
+    "replace": "$1 АВГ"
+  },
+  {
+    "pattern": "^(\\d{1,2})\\s+SEP$",
+    "replace": "$1 СЕН"
+  },
+  {
+    "pattern": "^(\\d{1,2})\\s+OCT$",
+    "replace": "$1 ОКТ"
+  },
+  {
+    "pattern": "^(\\d{1,2})\\s+NOV$",
+    "replace": "$1 НОЯ"
+  },
+  {
+    "pattern": "^(\\d{1,2})\\s+DEC$",
+    "replace": "$1 ДЕК"
+  },
+  {
+    "pattern": "^(\\d{1,2})\\s+Jan$",
+    "replace": "$1 янв."
+  },
+  {
+    "pattern": "^(\\d{1,2})\\s+Feb$",
+    "replace": "$1 фев."
+  },
+  {
+    "pattern": "^(\\d{1,2})\\s+Mar$",
+    "replace": "$1 мар."
+  },
+  {
+    "pattern": "^(\\d{1,2})\\s+Apr$",
+    "replace": "$1 апр."
+  },
+  {
+    "pattern": "^(\\d{1,2})\\s+May$",
+    "replace": "$1 мая"
+  },
+  {
+    "pattern": "^(\\d{1,2})\\s+Jun$",
+    "replace": "$1 июн."
+  },
+  {
+    "pattern": "^(\\d{1,2})\\s+Jul$",
+    "replace": "$1 июл."
+  },
+  {
+    "pattern": "^(\\d{1,2})\\s+Aug$",
+    "replace": "$1 авг."
+  },
+  {
+    "pattern": "^(\\d{1,2})\\s+Sep$",
+    "replace": "$1 сен."
+  },
+  {
+    "pattern": "^(\\d{1,2})\\s+Oct$",
+    "replace": "$1 окт."
+  },
+  {
+    "pattern": "^(\\d{1,2})\\s+Nov$",
+    "replace": "$1 ноя."
+  },
+  {
+    "pattern": "^(\\d{1,2})\\s+Dec$",
+    "replace": "$1 дек."
+  },
+  {
+    "pattern": "^(.+?)\\s+·\\s+(\\d+)\\s+of\\s+(\\d+)\\s+in\\s+·\\s+password$",
+    "replace": "$1  ·  $2 из $3  ·  пароль"
+  },
+  {
+    "pattern": "^(.+?)\\s+·\\s+(\\d+)\\s+of\\s+(\\d+)\\s+in$",
+    "replace": "$1  ·  $2 из $3"
+  },
+  {
+    "pattern": "^(\\d+)\\s+of\\s+(\\d+)\\s+in$",
+    "replace": "$1 из $2"
+  },
+  {
+    "pattern": "^CODE\\s+([A-Z0-9-]+)$",
+    "replace": "КОД  $1"
   }
 ]
