@@ -1,0 +1,10 @@
+{
+  "id": "neoru_loc_bridge",
+  "name": "Defilade RU Localization Bridge",
+  "version": "1.0",
+  "author": "neoru-droid",
+  "description": "Loads res://neoru_loc/ru_patch.gd safely when DefiladeSE is already installed.",
+  "priority": 190,
+  "depends": [],
+  "entry": "se_bridge.gd"
+}

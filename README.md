@@ -18,15 +18,24 @@
 
 ## Установка
 
-1. Скачай архив Defilade-RU-v1.2.zip и распакуй его целиком в отдельную папку.
-2. На Windows запусти Defilade-RU-Install.bat, проверь путь к папке с игрой и нажми «Установить русификатор». На Steam Deck / Linux выполни bash install-steamdeck.sh.
-3. Запусти игру - русский включится автоматически, а при желании язык можно переключать в настройках (ENGLISH / 简体中文 / РУССКИЙ).
+### Windows и Steam Deck / Linux
+1. Скачай архив [Defilade-RU-v1.2.zip](https://github.com/neoru-droid/defilade-ru/releases/download/v1.2/Defilade-RU-v1.2.zip) и распакуй его целиком в отдельную папку.
+2. На Windows запусти `Defilade-RU-Install.bat`, проверь путь к папке с игрой и нажми «Установить русификатор». На Steam Deck / Linux выполни `bash install-steamdeck.sh`.
+3. Запусти игру - русский включится автоматически, а при желании язык можно переключать в настройках (`ENGLISH` / `简体中文` / `РУССКИЙ`).
 
-## Проверка архива
+### Установка (macOS)
+1. Скачай нативный архив [Defilade-RU-macOS-v1.2.zip](https://github.com/neoru-droid/defilade-ru/releases/download/v1.2/Defilade-RU-macOS-v1.2.zip) (универсальная сборка для Apple Silicon M1-M4 и Intel) и распакуй его целиком в отдельную папку.
+2. Открой двойным кликом `install-macos.command` и выбери «1) Установить русификатор» (если macOS предупредит о файле из интернета: правой кнопкой -> Открыть, либо в Терминале выполни `xattr -dr com.apple.quarantine . && sh install-macos.command`).
+3. Из терминала также доступна установка `sh install-macos.sh --install` и полный откат с проверкой SHA-256: `sh install-macos.sh --uninstall`.
 
-- Архив: `Defilade-RU-v1.2.zip`
-- SHA-256: `d679bae1835619a3a4d72fd64c7b0ea783a31396238e3db53b4cdfcd06ec4343`
-- VirusTotal: [отчёт проверки](https://www.virustotal.com/gui/file/d679bae1835619a3a4d72fd64c7b0ea783a31396238e3db53b4cdfcd06ec4343)
+## Проверка архивов
+
+- Windows / Steam Deck: `Defilade-RU-v1.2.zip`
+  - SHA-256: `d679bae1835619a3a4d72fd64c7b0ea783a31396238e3db53b4cdfcd06ec4343`
+  - VirusTotal: [отчёт проверки (0/65)](https://www.virustotal.com/gui/file/d679bae1835619a3a4d72fd64c7b0ea783a31396238e3db53b4cdfcd06ec4343)
+- macOS (Apple Silicon / Intel): `Defilade-RU-macOS-v1.2.zip`
+  - SHA-256: `a47ed79edd4563bb103e84e99607292f931df577a9a299c7c7c5abc553f7e3af`
+  - VirusTotal: [отчёт проверки (0/66)](https://www.virustotal.com/gui/file/a47ed79edd4563bb103e84e99607292f931df577a9a299c7c7c5abc553f7e3af)
 
 ## Скриншоты
 
@@ -42,6 +51,7 @@
 ## История обновлений
 
 ### v1.2 (Early Access v0.1.249 / BuildID 27483321)
+- Добавил нативную сборку для macOS (`Defilade-RU-macOS-v1.2.zip`): универсальный GDExtension-загрузчик (`arm64` + `x86_64`) для Apple Silicon и Intel, установщик `install-macos.command` / `install-macos.sh` с автопоиском Steam, снятием карантина и чистым откатом SHA-256.
 - Исправил ошибку «устанавливаю и ничего не меняется» на Windows и Steam Deck: установщик больше не включает ошибочно режим моста DefiladeSE при осиротевшем `libsentry_orig.dll` без папки бэкапа, очищает старый `neoru_loc_bridge` и исправил загрузку `se_bridge.gd` для настоящего DefiladeSE.
 - Обновил локализацию под патч v0.1.249: добавил 209 официальных ключей и полностью перевёл новую встроенную Вики (41 раздел, 151+ подзаголовков, 607 абзацев).
 - Перевёл экран быстрого боя и фильтры сетевого лобби, кнопку «ДАЛЕЕ» и код карты в Генераторе карт, устранил наезды подписей («Земля / РЕАЛИЗМ», «Старты / СЕКТОР», «ПОКАЗ / ДОСТУПНЫЕ») и поправил перевод дат патчей.
