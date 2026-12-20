@@ -17,7 +17,7 @@
   },
   {
     "pattern": "^(?i)team\\s+(\\d+)$",
-    "replace": "Группа $1"
+    "replace": "Команда $1"
   },
   {
     "pattern": "^(?i)player\\s+(\\d+)$",
@@ -49,11 +49,11 @@
   },
   {
     "pattern": "^(?i)(\\d+)\\s+vehicles?$",
-    "replace": "$1 техн."
+    "replace": "$1 ед. техники"
   },
   {
     "pattern": "^(?i)tickets\\s*[:：]\\s*(.+)$",
-    "replace": "Подкрепления: $1"
+    "replace": "Очки: $1"
   },
   {
     "pattern": "^(?i)supply\\s*[:：]\\s*(.+)$",
@@ -125,7 +125,7 @@
   },
   {
     "pattern": "^(?i)A MINUTE,\\s*(\\d+)\\s+LORR(?:Y|IES)$",
-    "replace": "В МИНУТУ, ГРУЗОВИКОВ: $1"
+    "replace": "В МИНУТУ · ГРУЗОВИКОВ: $1"
   },
   {
     "pattern": "^(?i)HOLD ITS SQUARE\\s+(\\d+)s\\s+TO TAKE IT$",
@@ -141,7 +141,7 @@
   },
   {
     "pattern": "^(?i)the men think, see and shoot the same at every preset\\.\\s*Renderer:\\s*(.+)$",
-    "replace": "Бойцы мыслят, видят и стреляют одинаково при любом качестве. Рендерер: $1"
+    "replace": "Настройки графики не влияют на поведение, обзор и стрельбу бойцов. Рендерер: $1"
   },
   {
     "pattern": "^(?i)stops the match for every player\\s*·\\s*(\\d+)\\s+left$",
@@ -165,7 +165,7 @@
   },
   {
     "pattern": "^(?i)(\\d+)\\s+OF\\s+(\\d+)\\s+\\+(\\d+)\\s+TRAINING$",
-    "replace": "$1 ИЗ $2  +$3 В ОБУЧЕНИИ"
+    "replace": "$1 ИЗ $2  +$3 НА ОБУЧЕНИИ"
   },
   {
     "pattern": "^(?i)(\\d+)\\s+OF\\s+(\\d+)$",
@@ -185,7 +185,7 @@
   },
   {
     "pattern": "^(?i)DRONE PILOT\\s+(\\d+\\s*/\\s*\\d+)$",
-    "replace": "ПИЛОТ БПЛА  $1"
+    "replace": "ОПЕРАТОР БПЛА  $1"
   },
   {
     "pattern": "^(?i)GUNNER\\s+(\\d+\\s*/\\s*\\d+)$",
@@ -205,7 +205,7 @@
   },
   {
     "pattern": "^(?i)MEDEVACS\\s+(\\d+\\s*/\\s*\\d+)$",
-    "replace": "МЕДЭВАК  $1"
+    "replace": "САНИТАРЫ  $1"
   },
   {
     "pattern": "^(?i)Everybody off\\.\\s*(\\d+)\\s+aboard\\.$",
@@ -213,7 +213,7 @@
   },
   {
     "pattern": "^(?i)(x[\\d.]+)\\s+A DELIVERY$",
-    "replace": "$1 ЗА ХОДКУ"
+    "replace": "$1 ЗА РЕЙС"
   },
   {
     "pattern": "^(?i)ROAD\\s+(\\d+)\\s*M$",
@@ -305,7 +305,7 @@
   },
   {
     "pattern": "^(?i)([+-]?\\d+)\\s+A MINUTE\\s*·\\s*(x[\\d.]+)\\s+A DELIVERY$",
-    "replace": "$1 В МИНУТУ · $2 ЗА ХОДКУ"
+    "replace": "$1 В МИНУТУ · $2 ЗА РЕЙС"
   },
   {
     "pattern": "^(?i)(\\d+\\s*/\\s*\\d+)\\s+\\+(\\d+)\\s+COMING$",
@@ -341,7 +341,7 @@
   },
   {
     "pattern": "^(?i)MEDEVAC\\s+TRAINING\\s+(\\d+)\\s*s$",
-    "replace": "МЕДЭВАК: ОБУЧЕНИЕ $1 с"
+    "replace": "САНИТАР: ОБУЧЕНИЕ $1 с"
   },
   {
     "pattern": "^(?i)AMBULANCE\\s+TRAINING\\s+(\\d+)\\s*s$",
@@ -353,7 +353,7 @@
   },
   {
     "pattern": "^Who holds the town, and what holding it is worth:\\s*(\\d+%)\\s+more on every load your lorries bring\\.\\s*A clock shows while it is changing hands\\.$",
-    "replace": "Кто контролирует город и что даёт удержание: на $1 больше снабжения с каждой ходки грузовиков. Во время захвата показан таймер."
+    "replace": "Здесь видно, кто удерживает город. Грузовики этой стороны привозят на $1 больше припасов за рейс. Во время захвата появляется таймер."
   },
   {
     "pattern": "^(?i)EVERY MEDIC TENT HAS ITS\\s+(\\d+)$",
@@ -361,19 +361,19 @@
   },
   {
     "pattern": "^A, B and C on the map\\. Stand men on one with none of the enemy there to take it\\. Each one you hold adds (\\d+) men a minute\\.$",
-    "replace": "Точки A, B и C на карте. Разместите бойцов на точке без противника рядом, чтобы захватить её. Каждая удерживаемая точка добавляет $1 чел. в минуту."
+    "replace": "Точки A, B и C на карте. Оставьте бойцов на точке, чтобы захватить её. Поблизости не должно быть противников. Каждая ваша точка пополняет резерв на $1 чел. в минуту."
   },
   {
     "pattern": "^Your money for bases, buildings, men and vehicles\\. Lorries bring it in, and every town you hold adds (\\d+%) to each load\\.$",
-    "replace": "Ресурс для баз, построек, бойцов и техники. Грузовики подвозят снабжение, а каждый удерживаемый город добавляет $1 к каждому грузу."
+    "replace": "Снабжение расходуется на строительство баз и зданий, набор бойцов и покупку техники. Припасы подвозят грузовики. Каждый удерживаемый город увеличивает груз каждого рейса на $1."
   },
   {
     "pattern": "^Slides (.+?) off the screen for a clear view of the battle, and brings it back\\.$",
-    "replace": "Убирает блок «$1» за край экрана для чистого обзора боя и возвращает обратно."
+    "replace": "Скрывает панель «$1», чтобы она не закрывала обзор, или возвращает её на экран."
   },
   {
     "pattern": "^What a plain right-click on the ground does for this squad\\. MOVE gets there\\. ATTACK MOVE fights its way there and takes it\\. SECURE AREA clears the ground round the click and holds it\\.(?:.*?) DIRECT puts every man under your direct control\\.$",
-    "replace": "Действие по обычному правому клику по земле для этого отделения. ДВИЖЕНИЕ: выйти в точку. АТАКА В ДВИЖЕНИИ: пробиться с боем и занять её. ЗАНЯТЬ СЕКТОР: зачистить и удерживать район вокруг клика. РУЧНОЙ: прямой контроль над каждым бойцом."
+    "replace": "Приказ отделению по щелчку правой кнопкой мыши по земле. «ДВИЖЕНИЕ» — идти в указанную точку. «ДВИЖЕНИЕ С БОЕМ» — пробиться к ней и занять позицию. «ЗАНЯТЬ СЕКТОР» — зачистить и удерживать участок вокруг точки. «РУЧНОЙ» — управлять каждым бойцом отдельно."
   },
   {
     "pattern": "^(?i)(\\d+)\\s+RUNNERS?\\s+AT\\s+MOST$",
@@ -425,7 +425,7 @@
   },
   {
     "pattern": "^(?i)HOME\\s*\\|\\s*(\\d+)$",
-    "replace": "НА БАЗУ | $1"
+    "replace": "НА БАЗЕ | $1"
   },
   {
     "pattern": "^(?i)MEN\\s+(\\d+)$",
@@ -457,7 +457,7 @@
   },
   {
     "pattern": "^(?i)BEING TAKEN\\s*·?\\s*(\\d+)\\s*S$",
-    "replace": "ПОТЕРЯ · $1 с"
+    "replace": "ИДЁТ ЗАХВАТ · $1 с"
   },
   {
     "pattern": "^(?i)TAKING\\s*·?\\s*(\\d+)\\s*S$",
@@ -505,19 +505,19 @@
   },
   {
     "pattern": "^(?i)(\\d+)\\s*/\\s*(\\d+)\\s*·\\s*PACKING$",
-    "replace": "$1/$2 · СВЁРТЫВАНИЕ"
+    "replace": "$1/$2 · СВОРАЧИВАНИЕ"
   },
   {
     "pattern": "^(?i)DRAG TO SIZE\\s*·\\s*(\\d+\\s*M)$",
-    "replace": "ПОТЯНИТЕ ДЛЯ РАЗМЕРА · $1"
+    "replace": "ЗАДАЙТЕ РАЗМЕР МЫШЬЮ · $1"
   },
   {
     "pattern": "^(?i)Put down a gunner at\\s+(\\d+\\s*m)$",
-    "replace": "Снял пулемётчика на $1"
+    "replace": "Вывел из строя пулемётчика с $1"
   },
   {
     "pattern": "^(?i)Revived\\s+(.+)$",
-    "replace": "Поднял: $1"
+    "replace": "Вернул в строй: $1"
   },
   {
     "pattern": "^(?i)BARRACKS\\s*·\\s*NEAR\\s+(.+)$",
@@ -545,7 +545,7 @@
   },
   {
     "pattern": "^(?i)Settled after\\s+([^,]+),\\s+(.+)\\s+lying$",
-    "replace": "Стабилизация через $1, лёжа $2"
+    "replace": "Время стабилизации — $1, лёжа — $2"
   },
   {
     "pattern": "^(?i)Wider walking\\s+([^,]+),\\s+pinned\\s+([^,]+),\\s+hit\\s+(.+)$",
@@ -561,11 +561,11 @@
   },
   {
     "pattern": "^(?i)A rifle round into him down takes\\s+(.+)\\s+off$",
-    "replace": "Выстрел из винтовки по сбитому отнимает $1"
+    "replace": "Попадание из винтовки по лежащему раненому отнимает $1"
   },
   {
     "pattern": "^(?i)A medic has him up in\\s+([^,]+),\\s+anyone else\\s+(.+)$",
-    "replace": "Медик поднимает за $1, остальные за $2"
+    "replace": "Медик вернёт бойца в строй за $1, любой другой боец — за $2"
   },
   {
     "pattern": "^(?i)(\\d+)\\s+inside\\s+([^,]+),\\s+nothing past\\s+([^,]+),\\s+thrown\\s+(.+)$",
@@ -573,11 +573,11 @@
   },
   {
     "pattern": "^(?i)([A-Z0-9]+)\\s+in\\s+(\\d+)\\s+XP:\\s+hits\\s+([^,]+),\\s+reload\\s+(.+)$",
-    "replace": "$1 через $2 опыта: меткость $3, перезарядка $4"
+    "replace": "$1 через $2 ед. опыта. Меткость $3, перезарядка $4"
   },
   {
     "pattern": "^(?i)([A-Z0-9]+)\\s+in\\s+(\\d+)\\s+XP:\\s+(.+)$",
-    "replace": "$1 через $2 опыта: $3"
+    "replace": "$1 через $2 ед. опыта. $3"
   },
   {
     "pattern": "^(?i)keeps heads down this near;\\s+(.+)\\s+on the bipod$",
@@ -609,7 +609,7 @@
   },
   {
     "pattern": "^(?i)TICKETS\\s+(.+)$",
-    "replace": "ПОДКРЕПЛЕНИЯ $1"
+    "replace": "ОЧКИ $1"
   },
   {
     "pattern": "^(?i)ENEMY\\s+(.+)$",
@@ -633,7 +633,7 @@
   },
   {
     "pattern": "^(?i)twice your resolution,\\s*(\\d+)\\s*x\\s*(\\d+):\\s*needs a strong GPU$",
-    "replace": "вдвое выше вашего разрешения, $1 x $2: нужна мощная видеокарта"
+    "replace": "Удвоенное разрешение ($1 × $2). Требуется мощная видеокарта"
   },
   {
     "pattern": "^MAP\\s+·\\s+(.+)$",
@@ -657,11 +657,11 @@
   },
   {
     "pattern": "^YOUR ARMY\\s+·\\s+(\\d+)\\s+of\\s+(\\d+)\\s+men\\s+·\\s+(.+?)\\s+of\\s+(.+?)\\s+supply\\s+·\\s+over,\\s+cut to fit$",
-    "replace": "ВАША АРМИЯ   ·   $1 из $2 бойцов   ·   $3 из $4 снабжения   ·   сверх лимита, урезано"
+    "replace": "ВАША АРМИЯ   ·   $1 из $2 бойцов   ·   $3 из $4 ед. снабжения   ·   состав сокращён до лимита"
   },
   {
     "pattern": "^YOUR ARMY\\s+·\\s+(\\d+)\\s+of\\s+(\\d+)\\s+men\\s+·\\s+(.+?)\\s+of\\s+(.+?)\\s+supply$",
-    "replace": "ВАША АРМИЯ   ·   $1 из $2 бойцов   ·   $3 из $4 снабжения"
+    "replace": "ВАША АРМИЯ   ·   $1 из $2 бойцов   ·   $3 из $4 ед. снабжения"
   },
   {
     "pattern": "^(?i)(BLUE|RED|YELLOW|GREEN|CYAN|PURPLE|WHITE|ORANGE|MAGENTA|GREY)\\s+(you|AI|empty)\\s+(\\d+)\\s+men$",
@@ -717,7 +717,7 @@
   },
   {
     "pattern": "^(?i)(.+?)\\s+before you can deploy$",
-    "replace": "$1 до высадки"
+    "replace": "$1 до развёртывания"
   },
   {
     "pattern": "^(?i)building the battlefield\\s*\\.{0,3}$",
